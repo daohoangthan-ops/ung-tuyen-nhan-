@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký Ứng Tuyển Nhân Viên</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>ĐĂNG KÝ ỨNG TUYỂN NHÂN VIÊN KHU VUI CHƠI 3.DOM</h1>
+        <p>Vui lòng điền đầy đủ thông tin bên dưới để nộp hồ sơ</p>
+      </header>
+
+      <form id="applicationForm">
+        <!-- 1. Họ và tên -->
+        <div class="form-group">
+          <label for="fullName"
+            >Họ và tên <span class="required">*</span></label
+          >
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Nhập họ và tên của bạn"
+            required
+          />
+        </div>
+
+        <!-- 2. Tuổi -->
+        <div class="form-group">
+          <label for="age">Tuổi <span class="required">*</span></label>
+          <input
+            type="number"
+            id="age"
+            name="age"
+            min="15"
+            max="65"
+            placeholder="Nhập số tuổi"
+            required
+          />
+        </div>
+
+        <!-- 3. Số điện thoại hoặc Email (Mới thêm) -->
+        <div class="form-group">
+          <label for="contact"
+            >Số điện thoại hoặc Email <span class="required">*</span></label
+          >
+          <input
+            type="text"
+            id="contact"
+            name="contact"
+            placeholder="Ví dụ: 0912345678 hoặc tenban@gmail.com"
+            required
+          />
+        </div>
+
+        <!-- 4. Giới tính -->
+        <div class="form-group">
+          <label>Giới tính <span class="required">*</span></label>
+          <div class="radio-group">
+            <label class="radio-item">
+              <input type="radio" name="gender" value="Nam" required /> Nam
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="gender" value="Nữ" /> Nữ
+            </label>
+          </div>
+        </div>
+
+        <!-- 5. Còn đi học hay không -->
+        <div class="form-group">
+          <label
+            >Hiện tại bạn còn đi học không?
+            <span class="required">*</span></label
+          >
+          <div class="radio-group">
+            <label class="radio-item">
+              <input
+                type="radio"
+                name="isStudent"
+                value="Còn đi học"
+                required
+              />
+              Còn đi học (Học sinh / Sinh viên)
+            </label>
+            <label class="radio-item">
+              <input
+                type="radio"
+                name="isStudent"
+                value="Đã nghỉ học / Đi làm"
+              />
+              Không (Đã tốt nghiệp / Đi làm toàn thời gian)
+            </label>
+          </div>
+        </div>
+
+        <!-- 6. Có bằng cấp hay không -->
+        <div class="form-group">
+          <label for="qualification"
+            >Trình độ / Bằng cấp <span class="required">*</span></label
+          >
+          <select id="qualification" name="qualification" required>
+            <option value="">-- Chọn tình trạng bằng cấp --</option>
+            <option value="Chưa có bằng cấp">Chưa có bằng cấp</option>
+            <option value="Tốt nghiệp THPT">Đã tốt nghiệp THPT (Cấp 3)</option>
+            <option value="Trung cấp / Cao đẳng / Đại học">
+              Có bằng Trung cấp / Cao đẳng / Đại học
+            </option>
+            <option value="Chứng chỉ nghề khác">Có chứng chỉ nghề khác</option>
+          </select>
+        </div>
+
+        <!-- 7. Vị trí mong muốn ứng tuyển -->
+        <div class="form-group">
+          <label for="position"
+            >Vị trí mong muốn ứng tuyển <span class="required">*</span></label
+          >
+          <select id="position" name="position" required>
+            <option value="">-- Chọn vị trí công việc --</option>
+            <option value="Phục vụ">Phục vụ</option>
+            <option value="Lẩu nướng">Nhân viên bếp / Lẩu nướng</option>
+            <option value="Bảo vệ">Bảo vệ</option>
+            <option value="Soát vé">Soát vé</option>
+            <option value="Điều khiển trò chơi">Điều khiển trò chơi</option>
+          </select>
+        </div>
+
+        <!-- Nút gửi form -->
+        <button type="submit" class="btn-submit">Gửi Đơn Ứng Tuyển</button>
+      </form>
+
+      <!-- Khu vực hiển thị kết quả -->
+      <div id="resultBox" class="result-box hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
