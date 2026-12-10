@@ -3,16 +3,52 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Đăng Ký Ứng Tuyển Nhân Viên</title>
+    <title>Đăng Ký Ứng Tuyển Nhân Viên - Khu Vui Chơi Sóc Trăng</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="container">
       <header>
-        <h1>ĐĂNG KÝ ỨNG TUYỂN NHÂN VIÊN KHU VUI CHƠI 3.DOM</h1>
-        <p>Vui lòng điền đầy đủ thông tin bên dưới để nộp hồ sơ</p>
+        <h1>ĐĂNG KÝ ỨNG TUYỂN NHÂN VIÊN</h1>
+        <p>
+          Khu Vui Chơi Trẻ Em tại Sóc Trăng — Vui lòng điền đầy đủ thông tin bên
+          dưới để nộp hồ sơ
+        </p>
+        <div class="info-link-box">
+          <span>Tìm hiểu thêm về khu vui chơi tại Sóc Trăng:</span>
+          <a
+            href="https://khuvuichoitreemtrongnha.com/khu-vui-choi-tai-soc-trang/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://khuvuichoitreemtrongnha.com/khu-vui-choi-tai-soc-trang/
+          </a>
+        </div>
       </header>
 
+      <!-- Khu vực hình ảnh thực tế -->
+      <section class="gallery-section">
+        <h2 class="section-title">Hình ảnh thực tế tại khu vui chơi</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="ảnh nhà banh.jpg" alt="Khu nhà banh vui chơi" />
+            <figcaption>Nhà bóng &amp; khu liên hoàn</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="anh-quay-nuoc.jpg"
+              alt="Khu vui chơi ngoài trời và ẩm thực"
+            />
+            <figcaption>Khu vui chơi ngoài trời &amp; ẩm thực</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="anh-ngoai-troi.jpg" alt="Khu khủng long phiêu lưu" />
+            <figcaption>Khu khủng long phiêu lưu</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Form đăng ký ứng tuyển -->
       <form id="applicationForm">
         <!-- 1. Họ và tên -->
         <div class="form-group">
@@ -42,7 +78,7 @@
           />
         </div>
 
-        <!-- 3. Số điện thoại hoặc Email (Mới thêm) -->
+        <!-- 3. Số điện thoại hoặc Email -->
         <div class="form-group">
           <label for="contact"
             >Số điện thoại hoặc Email <span class="required">*</span></label
@@ -120,7 +156,7 @@
           <select id="position" name="position" required>
             <option value="">-- Chọn vị trí công việc --</option>
             <option value="Phục vụ">Phục vụ</option>
-            <option value="Lẩu nướng">Nhân viên bếp / Lẩu nướng</option>
+            <option value="Lẩu nướng">Lẩu nướng</option>
             <option value="Bảo vệ">Bảo vệ</option>
             <option value="Soát vé">Soát vé</option>
             <option value="Điều khiển trò chơi">Điều khiển trò chơi</option>
