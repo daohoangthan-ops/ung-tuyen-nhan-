@@ -3,173 +3,435 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Đăng Ký Ứng Tuyển Nhân Viên - Khu Vui Chơi Sóc Trăng</title>
+    <title>Tuyển Dụng Nhân Viên - Khu Vui Chơi Tại Sóc Trăng</title>
+
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Tuyển Dụng Nhân Viên Khu Vui Chơi Tại Sóc Trăng"
+    />
+    <meta
+      property="og:description"
+      content="Ứng tuyển các vị trí Phục vụ, BBQ/Lẩu, Bảo vệ, Bán vé và Vận hành trò chơi. Độ tuổi từ 16 trở lên, nộp hồ sơ trực tuyến nhanh gọn."
+    />
+    <meta property="og:image" content="ben-ngoai.jpg" />
+
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container">
-      <header>
-        <h1>ĐĂNG KÝ ỨNG TUYỂN NHÂN VIÊN</h1>
-        <p>
-          Khu Vui Chơi Trẻ Em tại Sóc Trăng — Vui lòng điền đầy đủ thông tin bên
-          dưới để nộp hồ sơ
-        </p>
-        <div class="info-link-box">
-          <span>Tìm hiểu thêm về khu vui chơi tại Sóc Trăng:</span>
-          <a
-            href="https://khuvuichoitreemtrongnha.com/khu-vui-choi-tai-soc-trang/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            https://khuvuichoitreemtrongnha.com/khu-vui-choi-tai-soc-trang/
-          </a>
-        </div>
-      </header>
+    <!-- Thanh điều hướng đầu trang kiểu cổng tuyển dụng -->
+    <header class="top-nav">
+      <div class="nav-inner">
+        <a href="#top" class="brand-logo">
+          <span class="brand-badge">16+</span>
+          <span>Khu Vui Chơi Tuyển Dụng</span>
+        </a>
 
-      <!-- Khu vực hình ảnh thực tế -->
-      <section class="gallery-section">
-        <h2 class="section-title">Hình ảnh thực tế tại khu vui chơi</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-card">
-            <img src="ảnh nhà banh.jpg" alt="Khu nhà banh vui chơi" />
-            <figcaption>Nhà bóng &amp; khu liên hoàn</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img
-              src="anh-quay-nuoc.jpg"
-              alt="Khu vui chơi ngoài trời và ẩm thực"
-            />
-            <figcaption>Khu vui chơi ngoài trời &amp; ẩm thực</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img src="anh-ngoai-troi.jpg" alt="Khu khủng long phiêu lưu" />
-            <figcaption>Khu khủng long phiêu lưu</figcaption>
-          </figure>
+        <nav class="nav-links" aria-label="Điều hướng nhanh">
+          <a href="#vi-tri">Vị trí &amp; Ca làm</a>
+          <a href="#hinh-anh">Không gian</a>
+          <a href="#ung-tuyen" class="nav-cta">Nộp đơn ngay</a>
+          <a href="#lien-he-cuoi">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="page-wrapper">
+      <!-- Khối trên: Trái (tiêu đề + lọc vị trí nhanh + thẻ điểm nổi bật) | Phải (tóm tắt ứng tuyển nhanh) -->
+      <section
+        class="hero-grid"
+        id="vi-tri"
+        aria-label="Tổng quan và chọn vị trí"
+      >
+        <div class="hero-main">
+          <h1>Đang tuyển nhân sự khu vui chơi tại Sóc Trăng!</h1>
+          <p class="hero-sub">
+            Nhận hồ sơ từ <strong>16 tuổi trở lên</strong>. Làm việc thân thiện,
+            rõ ràng ca làm &amp; quyền lợi.
+          </p>
+
+          <!-- Thanh lọc nhanh vị trí -->
+          <div class="quick-filter-bar">
+            <select
+              id="quickPositionFilter"
+              class="filter-select"
+              aria-label="Lọc vị trí mong muốn"
+            >
+              <option value="">Tất cả vị trí đang tuyển</option>
+              <option value="Phục vụ">Phục vụ</option>
+              <option value="BBQ/Lẩu">BBQ/Lẩu</option>
+              <option value="Bảo vệ">Bảo vệ</option>
+              <option value="Bán vé">Bán vé</option>
+              <option value="Vận hành trò chơi">Vận hành trò chơi</option>
+            </select>
+            <a href="#ung-tuyen" id="applyQuickBtn" class="btn-primary"
+              >Ứng tuyển ngay</a
+            >
+          </div>
+
+          <!-- Các nút tag chọn nhanh -->
+          <div class="tag-row">
+            <button type="button" class="tag-chip" data-pos="Phục vụ">
+              Phục vụ
+            </button>
+            <button type="button" class="tag-chip" data-pos="BBQ/Lẩu">
+              BBQ/Lẩu
+            </button>
+            <button type="button" class="tag-chip" data-pos="Bảo vệ">
+              Bảo vệ
+            </button>
+            <button type="button" class="tag-chip" data-pos="Bán vé">
+              Bán vé
+            </button>
+            <button type="button" class="tag-chip" data-pos="Vận hành trò chơi">
+              Vận hành trò chơi
+            </button>
+          </div>
+
+          <!-- Hai thẻ điểm nổi bật ngang hàng -->
+          <div class="highlight-cards">
+            <a href="#ung-tuyen" class="highlight-card">
+              <span class="badge-hot">Độ tuổi 16+</span>
+              <strong>Nhận hồ sơ từ 16 tuổi</strong>
+              <small>Phù hợp ca chiều - tối, cuối tuần &amp; lễ Tết</small>
+            </a>
+            <a href="#ung-tuyen" class="highlight-card">
+              <span class="badge-new">Nhanh</span>
+              <strong>Không cần CV phức tạp</strong>
+              <small>Điền form ngắn gọn, lưu trực tiếp hệ thống</small>
+            </a>
+          </div>
         </div>
+
+        <!-- Cột phải: Thẻ tổng quan & lối tắt tới form / chân trang -->
+        <aside class="hero-side">
+          <h2>Đăng ký ứng tuyển nhanh</h2>
+          <p class="side-desc">
+            Chọn vị trí phù hợp, điền thông tin cơ bản và gửi hồ sơ trực tuyến
+            chỉ trong 1 phút.
+          </p>
+          <a href="#ung-tuyen" class="btn-primary btn-block"
+            >Điền đơn ứng tuyển</a
+          >
+          <a href="#lien-he-cuoi" class="btn-secondary btn-block"
+            >Xem địa chỉ, đường đi &amp; SĐT</a
+          >
+        </aside>
       </section>
 
-      <!-- Form đăng ký ứng tuyển -->
-      <form id="applicationForm">
-        <!-- 1. Họ và tên -->
-        <div class="form-group">
-          <label for="fullName"
-            >Họ và tên <span class="required">*</span></label
-          >
-          <input
-            type="text"
-            id="fullName"
-            name="fullName"
-            placeholder="Nhập họ và tên của bạn"
-            required
-          />
-        </div>
+      <!-- Khối dưới: Cột trái (danh sách 5 vị trí & mô tả) | Cột phải (hình ảnh thực tế + form ứng tuyển) -->
+      <section class="content-grid">
+        <aside class="sidebar-roles">
+          <h2 class="box-title">Vị trí &amp; công việc</h2>
+          <ul class="role-menu">
+            <li>
+              <strong>Phục vụ</strong>
+              <span
+                >Đón khách, hỗ trợ bàn/khu ăn uống, giữ vệ sinh &amp; thái độ
+                thân thiện.</span
+              >
+            </li>
+            <li>
+              <strong>BBQ / Lẩu</strong>
+              <span
+                >Chuẩn bị, lên món, hỗ trợ bếp/nướng/lẩu gọn gàng, sạch
+                sẽ.</span
+              >
+            </li>
+            <li>
+              <strong>Bảo vệ</strong>
+              <span
+                >Trông coi cổng/bãi xe/an ninh khuôn viên, hướng dẫn khách lịch
+                sự.</span
+              >
+            </li>
+            <li>
+              <strong>Bán vé</strong>
+              <span
+                >Hướng dẫn vé vào cổng/trò chơi, thu chi rõ ràng, hỗ trợ phụ
+                huynh.</span
+              >
+            </li>
+            <li>
+              <strong>Vận hành trò chơi</strong>
+              <span
+                >Giám sát an toàn cho bé khi chơi, hướng dẫn đúng cách, giữ khu
+                gọn.</span
+              >
+            </li>
+          </ul>
+          <!-- Thay 'video-doc.mp4' bằng tên file video dọc của bạn (hoặc dán link nhúng <iframe> từ Facebook/YouTube vào trong khung nếu dùng embed) -->
+          <figure class="side-vertical-photo">
+            <video src="" autoplay loop muted playsinline controls></video>
+            <figcaption>Video không gian khu vui chơi</figcaption>
+          </figure>
+        </aside>
 
-        <!-- 2. Tuổi -->
-        <div class="form-group">
-          <label for="age">Tuổi <span class="required">*</span></label>
-          <input
-            type="number"
-            id="age"
-            name="age"
-            min="15"
-            max="65"
-            placeholder="Nhập số tuổi"
-            required
-          />
-        </div>
+        <div class="main-column">
+          <div id="hinh-anh" class="panel-box">
+            <h2 class="box-title">Không gian thực tế tại khu vui chơi</h2>
+            <div class="gallery-grid">
+              <!-- TODO: Đảm bảo tên file ảnh khớp với file trong thư mục và trên GitHub -->
+              <figure class="gallery-card">
+                <img
+                  src="ngoai-troi.jpg"
+                  alt="Khu vực bên ngoài khu vui chơi"
+                />
+                <figcaption>Bên ngoài khu</figcaption>
+              </figure>
 
-        <!-- 3. Số điện thoại hoặc Email -->
-        <div class="form-group">
-          <label for="contact"
-            >Số điện thoại hoặc Email <span class="required">*</span></label
-          >
-          <input
-            type="text"
-            id="contact"
-            name="contact"
-            placeholder="Ví dụ: 0912345678 hoặc tenban@gmail.com"
-            required
-          />
-        </div>
+              <figure class="gallery-card">
+                <img
+                  src="anh-anh-anh.jpg"
+                  alt="Nhà bóng và khu liên hoàn trong nhà"
+                />
+                <figcaption>Nhà bóng &amp; liên hoàn</figcaption>
+              </figure>
 
-        <!-- 4. Giới tính -->
-        <div class="form-group">
-          <label>Giới tính <span class="required">*</span></label>
-          <div class="radio-group">
-            <label class="radio-item">
-              <input type="radio" name="gender" value="Nam" required /> Nam
-            </label>
-            <label class="radio-item">
-              <input type="radio" name="gender" value="Nữ" /> Nữ
-            </label>
+              <figure class="gallery-card">
+                <img
+                  src="anh-quay-nuoc.jpg"
+                  alt="Khu vực vui chơi và không gian mở"
+                />
+                <figcaption>Khu vui chơi &amp; trải nghiệm</figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <img src="anh-ngoai-troi.jpg" alt="Khu trò chơi và vận động" />
+                <figcaption>Khu trò chơi &amp; vận động</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div id="ung-tuyen" class="panel-box">
+            <h2 class="box-title">Biểu mẫu đăng ký ứng tuyển</h2>
+
+            <form id="applicationForm" novalidate>
+              <div class="form-group">
+                <label for="fullName"
+                  >Họ và tên <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Ví dụ: Nguyễn Văn An"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="age"
+                  >Tuổi (tối thiểu 16) <span class="required">*</span></label
+                >
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  min="16"
+                  max="65"
+                  placeholder="Ví dụ: 17"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact"
+                  >Số điện thoại hoặc Email liên hệ
+                  <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="contact"
+                  name="contact"
+                  placeholder="Ví dụ: 0901234567 hoặc email@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label>Giới tính <span class="required">*</span></label>
+                <div class="radio-group">
+                  <label class="radio-item">
+                    <input type="radio" name="gender" value="Nam" required />
+                    <span>Nam</span>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="gender" value="Nữ" />
+                    <span>Nữ</span>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="gender" value="Khác" />
+                    <span>Khác</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="studentStatus"
+                  >Tình trạng học tập <span class="required">*</span></label
+                >
+                <select id="studentStatus" name="studentStatus" required>
+                  <option value="">-- Chọn tình trạng --</option>
+                  <option value="Học sinh">Học sinh</option>
+                  <option value="Sinh viên">Sinh viên</option>
+                  <option value="Đã tốt nghiệp / Không còn đi học">
+                    Đã tốt nghiệp / Không còn đi học
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="qualification"
+                  >Trình độ / Bằng cấp <span class="required">*</span></label
+                >
+                <select id="qualification" name="qualification" required>
+                  <option value="">-- Chọn trình độ --</option>
+                  <option value="THCS (Lớp 9)">THCS (Lớp 9)</option>
+                  <option value="THPT (Lớp 10 - 12)">THPT (Lớp 10 - 12)</option>
+                  <option value="Trung cấp / Cao đẳng">
+                    Trung cấp / Cao đẳng
+                  </option>
+                  <option value="Đại học">Đại học</option>
+                  <option value="Khác">Khác</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="position"
+                  >Vị trí mong muốn <span class="required">*</span></label
+                >
+                <select id="position" name="position" required>
+                  <option value="">-- Chọn vị trí ứng tuyển --</option>
+                  <option value="Phục vụ">Phục vụ</option>
+                  <option value="BBQ/Lẩu">BBQ/Lẩu</option>
+                  <option value="Bảo vệ">Bảo vệ</option>
+                  <option value="Bán vé">Bán vé</option>
+                  <option value="Vận hành trò chơi">Vận hành trò chơi</option>
+                </select>
+              </div>
+
+              <p class="privacy-note">
+                Thông tin chỉ dùng cho mục đích tiếp nhận và trao đổi hồ sơ
+                tuyển dụng của khu vui chơi.
+              </p>
+
+              <button type="submit" id="submitBtn" class="btn-submit">
+                Gửi đơn ứng tuyển
+              </button>
+            </form>
+
+            <div
+              id="resultBox"
+              class="result-box hidden"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Phần cuối trang kiểu chân trang 2 tầng -->
+    <footer id="lien-he-cuoi" class="site-footer">
+      <div class="footer-hotline-band">
+        <div class="footer-inner hotline-grid">
+          <div class="hotline-box">
+            <p class="hotline-heading">Hotline &amp; Zalo tuyển dụng</p>
+            <p class="hotline-sub">
+              Hỗ trợ ứng viên hỏi ca làm, lịch nhận việc (từ 16 tuổi)
+            </p>
+            <!-- TODO: Thay bằng số điện thoại / Zalo thật của bạn -->
+            <p class="hotline-number">SĐT / Zalo: [Điền SĐT của bạn]</p>
+            <a href="#ung-tuyen" class="hotline-outline-btn"
+              >Gửi hồ sơ ứng tuyển</a
+            >
+          </div>
+
+          <div class="hotline-divider" aria-hidden="true"></div>
+
+          <div class="hotline-box">
+            <p class="hotline-heading">Vị trí &amp; đường đi tới khu</p>
+            <p class="hotline-sub">
+              Hướng dẫn đường đi, điểm mốc &amp; thời gian làm việc
+            </p>
+            <!-- TODO: Điền tuyến đường / mốc dễ tìm thực tế -->
+            <p class="hotline-number">[Điền tuyến đường / mốc tại Sóc Trăng]</p>
+            <a href="#hinh-anh" class="hotline-outline-btn"
+              >Xem ảnh không gian thực tế</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-main-band">
+        <div class="footer-inner footer-columns">
+          <div class="footer-col-info">
+            <h3>Về chúng tôi</h3>
+            <!-- TODO: Điền tên khu vui chơi / đơn vị quản lý, địa chỉ chi tiết, SĐT và email -->
+            <p class="company-name">[Điền Tên Khu Vui Chơi / Đơn Vị Quản Lý]</p>
+            <p>
+              <strong>Vị trí &amp; đường đi:</strong> [Điền địa chỉ cụ thể /
+              tuyến đường tại Trà Quýt, Sóc Trăng]
+            </p>
+            <p>
+              <strong>Ca làm việc:</strong> Ca chiều - tối, cuối tuần và lễ Tết
+              (nhận hồ sơ từ 16 tuổi)
+            </p>
+            <p><strong>Điện thoại / Zalo:</strong> [Điền SĐT của bạn]</p>
+            <p><strong>Email liên hệ:</strong> [Điền email liên hệ của bạn]</p>
+          </div>
+
+          <div class="footer-col-links">
+            <h3>Thông tin</h3>
+            <ul>
+              <li><a href="#vi-tri">Tổng quan tuyển dụng</a></li>
+              <li><a href="#hinh-anh">Hình ảnh khu vui chơi</a></li>
+              <li><a href="#ung-tuyen">Biểu mẫu ứng tuyển</a></li>
+              <li>
+                <a
+                  href="https://khuvuichoitreemtrongnha.com/khu-vui-choi-tai-soc-trang/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Bài viết tham khảo khu vui chơi Sóc Trăng
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col-connect">
+            <h3>Hỗ trợ ứng viên</h3>
+            <p>
+              Cần trao đổi nhanh trước khi nộp đơn hoặc hỏi đường đến khu vui
+              chơi, bạn có thể gọi/nhắn Zalo trực tiếp theo số ở trên hoặc điền
+              form để được phản hồi.
+            </p>
+            <a href="#ung-tuyen" class="footer-pill-btn"
+              >Đăng ký ngay hôm nay</a
+            >
           </div>
         </div>
 
-        <!-- 5. Còn đi học hay không -->
-        <div class="form-group">
-          <label
-            >Hiện tại bạn còn đi học không?
-            <span class="required">*</span></label
+        <div class="footer-inner footer-bottom">
+          <span
+            >© 2026 Khu Vui Chơi Tại Sóc Trăng - Trang tuyển dụng nhân sự</span
           >
-          <div class="radio-group">
-            <label class="radio-item">
-              <input
-                type="radio"
-                name="isStudent"
-                value="Còn đi học"
-                required
-              />
-              Còn đi học (Học sinh / Sinh viên)
-            </label>
-            <label class="radio-item">
-              <input
-                type="radio"
-                name="isStudent"
-                value="Đã nghỉ học / Đi làm"
-              />
-              Không (Đã tốt nghiệp / Đi làm toàn thời gian)
-            </label>
-          </div>
+          <span>Độ tuổi ứng tuyển tối thiểu: 16 tuổi</span>
         </div>
+      </div>
+    </footer>
 
-        <!-- 6. Có bằng cấp hay không -->
-        <div class="form-group">
-          <label for="qualification"
-            >Trình độ / Bằng cấp <span class="required">*</span></label
-          >
-          <select id="qualification" name="qualification" required>
-            <option value="">-- Chọn tình trạng bằng cấp --</option>
-            <option value="Chưa có bằng cấp">Chưa có bằng cấp</option>
-            <option value="Tốt nghiệp THPT">Đã tốt nghiệp THPT (Cấp 3)</option>
-            <option value="Trung cấp / Cao đẳng / Đại học">
-              Có bằng Trung cấp / Cao đẳng / Đại học
-            </option>
-            <option value="Chứng chỉ nghề khác">Có chứng chỉ nghề khác</option>
-          </select>
-        </div>
-
-        <!-- 7. Vị trí mong muốn ứng tuyển -->
-        <div class="form-group">
-          <label for="position"
-            >Vị trí mong muốn ứng tuyển <span class="required">*</span></label
-          >
-          <select id="position" name="position" required>
-            <option value="">-- Chọn vị trí công việc --</option>
-            <option value="Phục vụ">Phục vụ</option>
-            <option value="Lẩu nướng">Lẩu nướng</option>
-            <option value="Bảo vệ">Bảo vệ</option>
-            <option value="Soát vé">Soát vé</option>
-            <option value="Điều khiển trò chơi">Điều khiển trò chơi</option>
-          </select>
-        </div>
-
-        <!-- Nút gửi form -->
-        <button type="submit" class="btn-submit">Gửi Đơn Ứng Tuyển</button>
-      </form>
-
-      <!-- Khu vực hiển thị kết quả -->
-      <div id="resultBox" class="result-box hidden"></div>
-    </div>
+    <!-- Nút lên đầu trang nổi gọn ở góc dưới bên phải -->
+    <button
+      type="button"
+      id="scrollTopBtn"
+      class="scroll-top-btn hidden"
+      aria-label="Lên đầu trang"
+      title="Lên đầu trang"
+    >
+      ↑ Đầu trang
+    </button>
 
     <script src="script.js"></script>
   </body>
