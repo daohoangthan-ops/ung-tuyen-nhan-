@@ -1,6 +1,4 @@
-// TODO: Thay bằng URL Web App Google Apps Script hiện tại của bạn
-const APPS_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzHaQqjJQjouMcAqHKn17SU3QsXN3aXC0RlPGmzcBeu4GTBoj4qpMF-kQmyMxrzWD1pDg/exec";
+const APPS_SCRIPT_URL = "DAN_LINK_GOOGLE_APPS_SCRIPT_CUA_BAN_VAO_DAY";
 
 const MIN_AGE = 16;
 const MAX_AGE = 65;
@@ -13,7 +11,6 @@ const positionSelect = document.getElementById("position");
 const tagChips = document.querySelectorAll(".tag-chip");
 const scrollTopBtn = document.getElementById("scrollTopBtn");
 
-// Đồng bộ khi chọn vị trí ở thanh lọc nhanh hoặc bấm các nút tag
 function selectPosition(posValue) {
   if (positionSelect) {
     positionSelect.value = posValue;
@@ -42,7 +39,6 @@ tagChips.forEach((chip) => {
   });
 });
 
-// Hiển thị nút Lên đầu trang khi cuộn xuống quá 300px
 if (scrollTopBtn) {
   window.addEventListener("scroll", function () {
     if (window.scrollY > 300) {

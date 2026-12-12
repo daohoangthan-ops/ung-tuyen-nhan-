@@ -1,4 +1,3 @@
-/* Thiết lập chung */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,7 +11,6 @@ html {
 body {
   font-family: Arial, sans-serif;
   background-color: #ede6dc;
-  /* Họa tiết chấm li ti nhẹ dịu trên nền nâu sữa để bớt đơn điệu nhưng vẫn giữ khoảng thở */
   background-image: radial-gradient(
     rgba(133, 94, 8, 0.14) 1px,
     transparent 1px
@@ -23,7 +21,6 @@ body {
   line-height: 1.6;
 }
 
-/* Thanh điều hướng trên cùng */
 .top-nav {
   background-color: #faf6f0;
   border-bottom: 1px solid #dfd3c3;
@@ -91,14 +88,12 @@ body {
   color: #fffdf7;
 }
 
-/* Khung trang chính */
 .page-wrapper {
   max-width: 1120px;
   margin: 0 auto;
   padding: 24px 18px 36px;
 }
 
-/* Khối trên: Trái lớn + Phải thông tin */
 .hero-grid {
   display: grid;
   grid-template-columns: 1.85fr 1fr;
@@ -127,7 +122,6 @@ body {
   margin-bottom: 1.25rem;
 }
 
-/* Thanh lọc vị trí */
 .quick-filter-bar {
   display: flex;
   gap: 10px;
@@ -188,7 +182,6 @@ body {
   margin-top: 0.65rem;
 }
 
-/* Hàng nút chọn nhanh vị trí */
 .tag-row {
   display: flex;
   gap: 8px;
@@ -214,7 +207,6 @@ body {
   border-color: #c8961e;
 }
 
-/* Hai thẻ điểm nổi bật */
 .highlight-cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -249,7 +241,6 @@ body {
   color: #facc15;
 }
 
-/* Khung thông tin bên phải */
 .hero-side {
   background-color: #f3ece1;
   border: 1px solid #dfd3c3;
@@ -272,7 +263,6 @@ body {
   margin-bottom: 1rem;
 }
 
-/* Khối dưới: Danh sách vị trí bên trái + Nội dung & Form bên phải */
 .content-grid {
   display: grid;
   grid-template-columns: 1fr 1.85fr;
@@ -326,7 +316,31 @@ body {
   color: #4a3f35;
 }
 
-/* Lưới ảnh */
+.side-vertical-photo {
+  margin-top: 1.25rem;
+  background-color: #f3ece1;
+  border: 1px solid #dfd3c3;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.side-vertical-photo video,
+.side-vertical-photo iframe {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border: 0;
+  display: block;
+}
+
+.side-vertical-photo figcaption {
+  padding: 10px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #3d332a;
+}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -355,7 +369,6 @@ body {
   color: #3d332a;
 }
 
-/* Form ứng tuyển */
 .form-group {
   margin-bottom: 1rem;
 }
@@ -457,7 +470,6 @@ select:focus {
   color: #6b2d0c;
 }
 
-/* Chân trang 2 tầng */
 .site-footer {
   margin-top: 2rem;
 }
@@ -606,7 +618,6 @@ select:focus {
   color: #cbbba6;
 }
 
-/* Nút lên đầu trang */
 .scroll-top-btn {
   position: fixed;
   right: 20px;
@@ -636,7 +647,6 @@ select:focus {
   display: none;
 }
 
-/* Điện thoại & màn hình nhỏ */
 @media (max-width: 900px) {
   .hero-grid,
   .content-grid,
@@ -651,6 +661,11 @@ select:focus {
   .hotline-divider {
     width: 100%;
     height: 1px;
+  }
+
+  .side-vertical-photo video,
+  .side-vertical-photo iframe {
+    height: 300px;
   }
 }
 
@@ -676,38 +691,5 @@ select:focus {
     bottom: 14px;
     padding: 9px 13px;
     font-size: 13px;
-  }
-}
-/* ... các đoạn CSS cũ ở trên ... */
-
-.side-vertical-photo {
-  margin-top: 1.25rem;
-  background-color: #f3ece1;
-  border: 1px solid #dfd3c3;
-  border-radius: 10px;
-  overflow: hidden;
-  text-align: center;
-}
-
-.side-vertical-photo video,
-.side-vertical-photo iframe {
-  width: 100%;
-  height: 520px;
-  object-fit: cover;
-  border: 0;
-  display: block;
-}
-
-.side-vertical-photo figcaption {
-  padding: 10px 8px;
-  font-size: 14px;
-  font-weight: 600;
-  color: #3d332a;
-}
-
-@media (max-width: 900px) {
-  .side-vertical-photo video,
-  .side-vertical-photo iframe {
-    height: 300px;
   }
 }

@@ -14,12 +14,11 @@
       property="og:description"
       content="Ứng tuyển các vị trí Phục vụ, BBQ/Lẩu, Bảo vệ, Bán vé và Vận hành trò chơi. Độ tuổi từ 16 trở lên, nộp hồ sơ trực tuyến nhanh gọn."
     />
-    <meta property="og:image" content="ben-ngoai.jpg" />
+    <meta property="og:image" content="./ben-ngoai.jpg" />
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <!-- Thanh điều hướng đầu trang kiểu cổng tuyển dụng -->
     <header class="top-nav">
       <div class="nav-inner">
         <a href="#top" class="brand-logo">
@@ -37,7 +36,6 @@
     </header>
 
     <main id="top" class="page-wrapper">
-      <!-- Khối trên: Trái (tiêu đề + lọc vị trí nhanh + thẻ điểm nổi bật) | Phải (tóm tắt ứng tuyển nhanh) -->
       <section
         class="hero-grid"
         id="vi-tri"
@@ -50,7 +48,6 @@
             rõ ràng ca làm &amp; quyền lợi.
           </p>
 
-          <!-- Thanh lọc nhanh vị trí -->
           <div class="quick-filter-bar">
             <select
               id="quickPositionFilter"
@@ -69,7 +66,6 @@
             >
           </div>
 
-          <!-- Các nút tag chọn nhanh -->
           <div class="tag-row">
             <button type="button" class="tag-chip" data-pos="Phục vụ">
               Phục vụ
@@ -88,7 +84,6 @@
             </button>
           </div>
 
-          <!-- Hai thẻ điểm nổi bật ngang hàng -->
           <div class="highlight-cards">
             <a href="#ung-tuyen" class="highlight-card">
               <span class="badge-hot">Độ tuổi 16+</span>
@@ -103,7 +98,6 @@
           </div>
         </div>
 
-        <!-- Cột phải: Thẻ tổng quan & lối tắt tới form / chân trang -->
         <aside class="hero-side">
           <h2>Đăng ký ứng tuyển nhanh</h2>
           <p class="side-desc">
@@ -119,7 +113,6 @@
         </aside>
       </section>
 
-      <!-- Khối dưới: Cột trái (danh sách 5 vị trí & mô tả) | Cột phải (hình ảnh thực tế + form ứng tuyển) -->
       <section class="content-grid">
         <aside class="sidebar-roles">
           <h2 class="box-title">Vị trí &amp; công việc</h2>
@@ -160,9 +153,17 @@
               >
             </li>
           </ul>
-          <!-- Thay 'video-doc.mp4' bằng tên file video dọc của bạn (hoặc dán link nhúng <iframe> từ Facebook/YouTube vào trong khung nếu dùng embed) -->
+
+          <!-- Khung video dọc nằm gọn ở cột trái (nếu chưa có file .mp4 thì có thể đổi sang <iframe> nhúng) -->
           <figure class="side-vertical-photo">
-            <video src="" autoplay loop muted playsinline controls></video>
+            <video
+              src="./video-doc.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              controls
+            ></video>
             <figcaption>Video không gian khu vui chơi</figcaption>
           </figure>
         </aside>
@@ -171,10 +172,9 @@
           <div id="hinh-anh" class="panel-box">
             <h2 class="box-title">Không gian thực tế tại khu vui chơi</h2>
             <div class="gallery-grid">
-              <!-- TODO: Đảm bảo tên file ảnh khớp với file trong thư mục và trên GitHub -->
               <figure class="gallery-card">
                 <img
-                  src="ngoai-troi.jpg"
+                  src="./ben-ngoai.jpg"
                   alt="Khu vực bên ngoài khu vui chơi"
                 />
                 <figcaption>Bên ngoài khu</figcaption>
@@ -182,7 +182,7 @@
 
               <figure class="gallery-card">
                 <img
-                  src="anh-anh-anh.jpg"
+                  src="./nha-bong.jpg"
                   alt="Nhà bóng và khu liên hoàn trong nhà"
                 />
                 <figcaption>Nhà bóng &amp; liên hoàn</figcaption>
@@ -190,14 +190,14 @@
 
               <figure class="gallery-card">
                 <img
-                  src="anh-quay-nuoc.jpg"
+                  src="./ngoai-troi.jpg"
                   alt="Khu vực vui chơi và không gian mở"
                 />
                 <figcaption>Khu vui chơi &amp; trải nghiệm</figcaption>
               </figure>
 
               <figure class="gallery-card">
-                <img src="anh-ngoai-troi.jpg" alt="Khu trò chơi và vận động" />
+                <img src="./khung-long.jpg" alt="Khu trò chơi và vận động" />
                 <figcaption>Khu trò chơi &amp; vận động</figcaption>
               </figure>
             </div>
@@ -332,7 +332,6 @@
       </section>
     </main>
 
-    <!-- Phần cuối trang kiểu chân trang 2 tầng -->
     <footer id="lien-he-cuoi" class="site-footer">
       <div class="footer-hotline-band">
         <div class="footer-inner hotline-grid">
@@ -341,7 +340,6 @@
             <p class="hotline-sub">
               Hỗ trợ ứng viên hỏi ca làm, lịch nhận việc (từ 16 tuổi)
             </p>
-            <!-- TODO: Thay bằng số điện thoại / Zalo thật của bạn -->
             <p class="hotline-number">SĐT / Zalo: [Điền SĐT của bạn]</p>
             <a href="#ung-tuyen" class="hotline-outline-btn"
               >Gửi hồ sơ ứng tuyển</a
@@ -355,7 +353,6 @@
             <p class="hotline-sub">
               Hướng dẫn đường đi, điểm mốc &amp; thời gian làm việc
             </p>
-            <!-- TODO: Điền tuyến đường / mốc dễ tìm thực tế -->
             <p class="hotline-number">[Điền tuyến đường / mốc tại Sóc Trăng]</p>
             <a href="#hinh-anh" class="hotline-outline-btn"
               >Xem ảnh không gian thực tế</a
@@ -368,7 +365,6 @@
         <div class="footer-inner footer-columns">
           <div class="footer-col-info">
             <h3>Về chúng tôi</h3>
-            <!-- TODO: Điền tên khu vui chơi / đơn vị quản lý, địa chỉ chi tiết, SĐT và email -->
             <p class="company-name">[Điền Tên Khu Vui Chơi / Đơn Vị Quản Lý]</p>
             <p>
               <strong>Vị trí &amp; đường đi:</strong> [Điền địa chỉ cụ thể /
@@ -422,7 +418,6 @@
       </div>
     </footer>
 
-    <!-- Nút lên đầu trang nổi gọn ở góc dưới bên phải -->
     <button
       type="button"
       id="scrollTopBtn"
@@ -433,6 +428,6 @@
       ↑ Đầu trang
     </button>
 
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>
