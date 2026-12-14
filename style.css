@@ -693,3 +693,93 @@ select:focus {
     font-size: 13px;
   }
 }
+/* Danh sách điều kiện & điều khoản trong chân trang */
+.footer-terms-list,
+.footer-quick-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-terms-list li {
+  font-size: 13.5px;
+  color: #e8dfd2;
+  line-height: 1.5;
+  padding-left: 12px;
+  border-left: 2px solid #c8961e;
+}
+
+.footer-quick-links a {
+  text-decoration: none;
+  color: #e8dfd2;
+  font-size: 14px;
+}
+
+.footer-quick-links a:hover {
+  color: #facc15;
+  text-decoration: underline;
+}
+/* Logo trên thanh điều hướng */
+.brand-logo-img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+/* Hiệu ứng con trỏ khi di vào ảnh có thể phóng to */
+.zoomable-img {
+  cursor: zoom-in;
+  transition: transform 0.25s ease;
+}
+
+.gallery-card:hover .zoomable-img {
+  transform: scale(1.03);
+}
+
+/* Khung phóng to ảnh (Lightbox) */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(25, 19, 14, 0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox.hidden {
+  display: none;
+}
+
+.lightbox img {
+  max-width: 92vw;
+  max-height: 78vh;
+  border-radius: 10px;
+  border: 2px solid #c8961e;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  margin-top: 12px;
+  color: #faf6f0;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  background: none;
+  border: none;
+  color: #facc15;
+  font-size: 36px;
+  line-height: 1;
+  cursor: pointer;
+}

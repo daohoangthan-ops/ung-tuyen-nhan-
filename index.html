@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tuyển Dụng Nhân Viên - Khu Vui Chơi 3.DOM KIDS</title>
+    <!-- Thay './logo.png' bằng file logo của bạn (đặt cùng thư mục với index.html) -->
+    <link rel="icon" type="image/png" href="logo-3-DOM-KIDS.png" />
 
     <meta property="og:type" content="website" />
     <meta
@@ -22,6 +24,12 @@
     <header class="top-nav">
       <div class="nav-inner">
         <a href="#top" class="brand-logo">
+          <img
+            src="logo-3-DOM-KIDS.png"
+            alt="Logo Khu Vui Chơi"
+            class="brand-logo-img"
+            onerror="this.style.display = 'none'"
+          />
           <span class="brand-badge">16+</span>
           <span>Khu Vui Chơi Tuyển Dụng</span>
         </a>
@@ -158,6 +166,8 @@
           <figure class="side-vertical-photo">
             <video
               src="./video-gioi-thieu.mp4"
+              poster="./ben-ngoai.jpg"
+              preload="metadata"
               autoplay
               loop
               muted
@@ -174,8 +184,10 @@
             <div class="gallery-grid">
               <figure class="gallery-card">
                 <img
-                  src="./ngoai-troi.jpg"
+                  src="./anh-quay-nuoc.jpg"
                   alt="Khu vực bên ngoài khu vui chơi"
+                  loading="lazy"
+                  class="zoomable-img"
                 />
                 <figcaption>Bên ngoài khu</figcaption>
               </figure>
@@ -184,14 +196,18 @@
                 <img
                   src="./anh-anh-anh.jpg"
                   alt="Nhà bóng và khu liên hoàn trong nhà"
+                  loading="lazy"
+                  class="zoomable-img"
                 />
                 <figcaption>Nhà bóng &amp; liên hoàn</figcaption>
               </figure>
 
               <figure class="gallery-card">
                 <img
-                  src="./anh-quay-nuoc.jpg"
+                  src="./ngoai-troi.jpg"
                   alt="Khu vực vui chơi và không gian mở"
+                  loading="lazy"
+                  class="zoomable-img"
                 />
                 <figcaption>Khu vui chơi &amp; trải nghiệm</figcaption>
               </figure>
@@ -200,6 +216,8 @@
                 <img
                   src="./anh-ngoai-troi.jpg"
                   alt="Khu trò chơi và vận động"
+                  loading="lazy"
+                  class="zoomable-img"
                 />
                 <figcaption>Khu trò chơi &amp; vận động</figcaption>
               </figure>
@@ -339,11 +357,11 @@
       <div class="footer-hotline-band">
         <div class="footer-inner hotline-grid">
           <div class="hotline-box">
-            <p class="hotline-heading">hotline &amp; Zalo tuyển dụng</p>
+            <p class="hotline-heading">Hotline &amp; Zalo tuyển dụng</p>
             <p class="hotline-sub">
               Hỗ trợ ứng viên hỏi ca làm, lịch nhận việc (từ 16 tuổi)
             </p>
-            <p class="hotline-number">SĐT / liên hệ: [0864413904]</p>
+            <p class="hotline-number">SĐT / Zalo: 0900 123 456 (Mẫu)</p>
             <a href="#ung-tuyen" class="hotline-outline-btn"
               >Gửi hồ sơ ứng tuyển</a
             >
@@ -367,25 +385,54 @@
       <div class="footer-main-band">
         <div class="footer-inner footer-columns">
           <div class="footer-col-info">
-            <h3>Về chúng tôi</h3>
-            <p class="company-name">Khu vui chơi 3.DOM KIDS / 3.DOM HOME</p>
+            <h3>Thông tin đơn vị &amp; ca làm</h3>
+            <p class="company-name">Khu Vui Chơi Gia Đình Sóc Trăng (Mẫu)</p>
             <p>
-              <strong>Vị trí &amp; đường đi:</strong> 171 Mạc Đĩnh Chi, khóm 5,
+              <strong>Đường đi &amp; địa chỉ:</strong> 171 Mạc Đĩnh Chi, khóm 5,
               Phú Lợi, Cần Thơ, Việt Nam
             </p>
             <p>
-              <strong>Ca làm việc:</strong> Ca chiều - tối, cuối tuần và lễ Tết
-              (nhận hồ sơ từ 16 tuổi)
+              <strong>Ca làm việc mẫu:</strong> Ca sáng 8h00–13h00 | Ca chiều
+              13h00–18h00 | Ca tối 18h00–22h00 (hỗ trợ xoay ca theo lịch học)
             </p>
-            <p><strong>Điện thoại / Zalo:</strong> 0862413400</p>
-            <p><strong>Email liên hệ:</strong> khuvuichoi3.DOM@gmail.com</p>
+            <p>
+              <strong>Mức lương mẫu:</strong> 20.000đ – 25.000đ/giờ hoặc thỏa
+              thuận theo ca (có phụ cấp lễ Tết)
+            </p>
+            <p>
+              <strong>Điện thoại / Zalo:</strong> 0900 123 456 —
+              <strong>Email:</strong> tuyendung.khuvuichoi@example.com
+            </p>
           </div>
 
           <div class="footer-col-links">
-            <h3>Thông tin</h3>
-            <ul>
-              <li><a href="#vi-tri">Tổng quan tuyển dụng</a></li>
-              <li><a href="#hinh-anh">Hình ảnh khu vui chơi</a></li>
+            <h3>Điều kiện &amp; điều khoản ứng tuyển</h3>
+            <ul class="footer-terms-list">
+              <li>
+                Ứng viên từ <strong>16 tuổi trở lên</strong>, trung thực, đúng
+                giờ và thái độ lịch sự với khách.
+              </li>
+              <li>
+                Học sinh từ 16–17 tuổi sắp xếp ca phù hợp lịch học và mang theo
+                giấy tờ tùy thân khi trao đổi.
+              </li>
+              <li>
+                Tuân thủ quy định an toàn, vệ sinh và hướng dẫn vận hành tại
+                từng khu vực được phân công.
+              </li>
+              <li>
+                Thông tin nộp qua form chỉ phục vụ tuyển dụng; thông tin mẫu
+                trên trang sẽ được cập nhật chính xác trước khi phát hành chính
+                thức.
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col-connect">
+            <h3>Liên kết &amp; hỗ trợ</h3>
+            <ul class="footer-quick-links">
+              <li><a href="#vi-tri">Tổng quan vị trí</a></li>
+              <li><a href="#quyen-loi">Ca làm, quyền lợi &amp; FAQ</a></li>
               <li><a href="#ung-tuyen">Biểu mẫu ứng tuyển</a></li>
               <li>
                 <a
@@ -397,26 +444,17 @@
                 </a>
               </li>
             </ul>
-          </div>
-
-          <div class="footer-col-connect">
-            <h3>Hỗ trợ ứng viên</h3>
-            <p>
-              Cần trao đổi nhanh trước khi nộp đơn hoặc hỏi đường đến khu vui
-              chơi, bạn có thể gọi/nhắn Zalo trực tiếp theo số ở trên hoặc điền
-              form để được phản hồi.
-            </p>
             <a href="#ung-tuyen" class="footer-pill-btn"
-              >Đăng ký ngay hôm nay</a
+              >Nộp đơn ứng tuyển ngay</a
             >
           </div>
         </div>
 
         <div class="footer-inner footer-bottom">
           <span
-            >© 2026 Khu Vui Chơi Tại Sóc Trăng - Trang tuyển dụng nhân sự</span
+            >© 2026 Khu Vui Chơi Gia Đình Sóc Trăng (Thông tin minh họa)</span
           >
-          <span>Độ tuổi ứng tuyển tối thiểu: 16 tuổi</span>
+          <span>Điều kiện tham gia: Từ 16 tuổi trở lên</span>
         </div>
       </div>
     </footer>
@@ -430,7 +468,25 @@
     >
       ↑ Đầu trang
     </button>
-
+    <!-- Khung phóng to ảnh khi bấm vào -->
+    <div
+      id="imageLightbox"
+      class="lightbox hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Xem ảnh phóng to"
+    >
+      <button
+        type="button"
+        id="closeLightboxBtn"
+        class="lightbox-close"
+        aria-label="Đóng ảnh"
+      >
+        &times;
+      </button>
+      <img id="lightboxImg" src="" alt="Ảnh phóng to" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
     <script src="./script.js"></script>
   </body>
 </html>

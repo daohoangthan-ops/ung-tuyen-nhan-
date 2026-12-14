@@ -140,3 +140,43 @@ form.addEventListener("submit", async function (event) {
     submitBtn.textContent = "Gửi đơn ứng tuyển";
   }
 });
+/* Logo trên thanh điều hướng */
+// Phóng to ảnh khi bấm vào trong khung không gian thực tế
+const lightbox = document.getElementById("imageLightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const closeLightboxBtn = document.getElementById("closeLightboxBtn");
+const zoomableImages = document.querySelectorAll(".zoomable-img");
+
+if (lightbox && lightboxImg && zoomableImages.length > 0) {
+  zoomableImages.forEach((img) => {
+    img.addEventListener("click", function () {
+      lightboxImg.src = this.src;
+      lightboxImg.alt = this.alt;
+      const captionEl = this.closest("figure")?.querySelector("figcaption");
+      lightboxCaption.textContent = captionEl
+        ? captionEl.textContent
+        : this.alt;
+      lightbox.classList.remove("hidden");
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.add("hidden");
+    lightboxImg.src = "";
+  }
+
+  closeLightboxBtn?.addEventListener("click", closeLightbox);
+
+  lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !lightbox.classList.contains("hidden")) {
+      closeLightbox();
+    }
+  });
+}
