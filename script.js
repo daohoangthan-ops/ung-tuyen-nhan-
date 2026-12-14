@@ -1,4 +1,5 @@
-const APPS_SCRIPT_URL = "DAN_LINK_GOOGLE_APPS_SCRIPT_CUA_BAN_VAO_DAY";
+const APPS_SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbzHaQqjJQjouMcAqHKn17SU3QsXN3aXC0RlPGmzcBeu4GTBoj4qpMF-kQmyMxrzWD1pDg/exec";
 
 const MIN_AGE = 16;
 const MAX_AGE = 65;
