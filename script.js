@@ -1,5 +1,5 @@
 const APPS_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbyvC6stjBuJSSPZ-3sYA22UNdKBCIiTcNoVee-ol92m_R9ckCN4xlh-ADbaLDCQxHJWuw/exec";
+  "https://script.google.com/macros/s/AKfycbzaIvsoIUsP6yRcGsLpCfrm_8Np8pftfdm7jYdyKuAThpb7QXkv9XAl6qb3YdK4VtgdTA/exec";
 
 const MIN_AGE = 16;
 const MAX_AGE = 65;
